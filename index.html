@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Velvet Table — Where taste meets elegance</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <img src="logo.png" alt="Velvet Table logo" class="logo">
+      </div>
+      <nav class="nav">
+        <button id="langToggle" aria-label="Toggle language">ES / EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 data-es>Velvet Table</h1>
+      <p class="tagline" data-es>Donde el sabor se viste de elegancia.</p>
+      <p class="tagline" data-en style="display:none;">Where taste meets elegance.</p>
+    </section>
+
+    <section class="about" id="about">
+      <h2 data-es>Sobre Velvet Table</h2>
+      <h2 data-en style="display:none;">About Velvet Table</h2>
+      <p data-es>
+        Anónimo, curado y minimalista. Velvet Table reseña restaurantes exclusivos y de tendencia, priorizando la experiencia estética y sensorial. Sin nombres detrás — sólo la mesa, la luz y el sabor.
+      </p>
+      <p data-en style="display:none;">
+        Anonymous, curated, minimal. Velvet Table reviews exclusive and on-trend restaurants, prioritizing aesthetic and sensory experience. No faces — only the table, the light and the taste.
+      </p>
+    </section>
+
+    <section class="latest" id="latest">
+      <h2 data-es>Últimas reseñas</h2>
+      <h2 data-en style="display:none;">Latest reviews</h2>
+
+      <!-- Example review card -->
+      <article class="review-card">
+        <div class="review-meta">
+          <h3 class="restaurant" data-es>Nombre del Restaurante — Madrid</h3>
+          <h3 class="restaurant" data-en style="display:none;">Restaurant Name — Madrid</h3>
+          <time>Oct 27, 2025</time>
+          <div class="rating">★★★★☆</div>
+        </div>
+        <div class="review-body">
+          <p data-es>
+            Ambiente: luces cálidas, mesas de mármol y servicio comedido. Plato destacado: risotto de trufa — perfecto en textura, ligero en sal.
+          </p>
+          <p data-en style="display:none;">
+            Ambience: warm lights, marble tables and discreet service. Highlight: truffle risotto — perfect texture, light seasoning.
+          </p>
+
+          <p class="memorable" data-es><strong>Detalle:</strong> La vajilla mate y la copa de cristal fino.</p>
+          <p class="memorable" data-en style="display:none;"><strong>Memorable:</strong> Matte porcelain and slender crystal glass.</p>
+
+          <p class="for" data-es><em>Recomendado para:</em> cena romántica, ocasión especial.</p>
+          <p class="for" data-en style="display:none;"><em>Recommended for:</em> romantic dinner, special occasion.</p>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="template" id="template">
+      <h2 data-es>Plantilla de reseña</h2>
+      <h2 data-en style="display:none;">Review template</h2>
+      <pre>
+1. Restaurante — ubicación
+2. Ambiente y diseño
+3. Servicio
+4. Platos probados (breve, sensorial)
+5. Detalle memorable
+6. Valoración (★ /5)
+7. Recomendado para...
+      </pre>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-es>© Velvet Table — Anónimo · Madrid · Bilingüe</p>
+      <p data-en style="display:none;">© Velvet Table — Anonymous · Madrid · Bilingual</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
